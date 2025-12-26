@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Zen Tab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #0f0f1a;
+      --bg-secondary: rgba(139, 92, 246, 0.08);
+      --text-primary: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --accent-purple: #8b5cf6;
+      --border-glass: rgba(139, 92, 246, 0.2);
+    }
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.7;
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+    
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-glass);
+      border-radius: 16px;
+      padding: 40px;
+    }
+    
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 32px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border-glass);
+    }
+    
+    .header svg {
+      color: var(--accent-purple);
+    }
+    
+    .header h1 {
+      font-size: 1.75rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+    
+    .last-updated {
+      color: var(--text-secondary);
+      font-size: 0.875rem;
+      margin-bottom: 32px;
+    }
+    
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--accent-purple);
+      margin-top: 32px;
+      margin-bottom: 12px;
+    }
+    
+    p, li {
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+    }
+    
+    ul {
+      padding-left: 24px;
+      margin-bottom: 16px;
+    }
+    
+    li {
+      margin-bottom: 8px;
+    }
+    
+    .highlight {
+      background: rgba(139, 92, 246, 0.15);
+      border-left: 3px solid var(--accent-purple);
+      padding: 16px 20px;
+      border-radius: 8px;
+      margin: 24px 0;
+    }
+    
+    .highlight p {
+      margin: 0;
+      color: var(--text-primary);
+    }
+    
+    a {
+      color: var(--accent-purple);
+      text-decoration: none;
+    }
+    
+    a:hover {
+      text-decoration: underline;
+    }
+    
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 32px;
+      padding: 12px 20px;
+      background: var(--accent-purple);
+      color: white;
+      border-radius: 8px;
+      font-weight: 500;
+      transition: opacity 0.2s;
+    }
+    
+    .back-link:hover {
+      opacity: 0.9;
+      text-decoration: none;
+    }
+    
+    .contact {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border-glass);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="12" cy="12" r="10"/>
+        <path d="M12 6v6l4 2"/>
+      </svg>
+      <h1>Privacy Policy</h1>
+    </div>
+    
+    <p class="last-updated">Last updated: December 26, 2025</p>
+    
+    <div class="highlight">
+      <p><strong>TL;DR:</strong> Zen Tab stores all your data locally on your device. We don't collect, track, or share your personal information.</p>
+    </div>
+    
+    <h2>Data Storage</h2>
+    <p>All your notes, settings, and focus statistics are stored locally on your device using Chrome's storage API. Your data never leaves your browser.</p>
+    
+    <h2>What We Don't Collect</h2>
+    <ul>
+      <li>We do not collect any personal information</li>
+      <li>We do not track your browsing activity</li>
+      <li>We do not use analytics or tracking cookies</li>
+      <li>We do not share any data with third parties</li>
+    </ul>
+    
+    <h2>License Verification</h2>
+    <p>If you activate a Pro license, your license key is verified through our secure API hosted on Supabase. This verification only checks if your license key is valid and active. No personal data is transmitted during this process.</p>
+    
+    <h2>AI Summarization (Pro Feature)</h2>
+    <p>When you use the AI summarization feature, your notes are temporarily sent to our secure API for processing. This data is not stored on our servers and is only used to generate summaries. The processing happens in real-time and the data is immediately discarded after the summary is returned.</p>
+    
+    <h2>Third-Party Services</h2>
+    <p>Zen Tab uses the following third-party services:</p>
+    <ul>
+      <li><strong>Google Fonts:</strong> For typography (subject to Google's privacy policy)</li>
+      <li><strong>Supabase:</strong> For license verification and AI processing (secure, privacy-focused infrastructure)</li>
+    </ul>
+    
+    <h2>Your Rights</h2>
+    <p>Since all data is stored locally on your device, you have full control over it. You can:</p>
+    <ul>
+      <li>View all stored data through Chrome's developer tools</li>
+      <li>Delete all data by clearing extension storage or uninstalling the extension</li>
+      <li>Export your notes at any time (Pro feature)</li>
+    </ul>
+    
+    <h2>Changes to This Policy</h2>
+    <p>We may update this privacy policy from time to time. Any changes will be reflected with an updated "Last updated" date at the top of this page.</p>
+    
+    <div class="contact">
+      <h2>Contact Us</h2>
+      <p>If you have any questions about this privacy policy or our practices, please contact us at:</p>
+      <p><a href="mailto:hello@theqdsgroup.com">hello@theqdsgroup.com</a></p>
+    </div>
+    
+    <a href="dashboard.html" class="back-link">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M19 12H5M12 19l-7-7 7-7"/>
+      </svg>
+      Back to Zen Tab
+    </a>
+  </div>
+</body>
+</html>
